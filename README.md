@@ -1,4 +1,4 @@
-# Hi, I'm Robzdd 👋
+# Hi, I'm Robi Permana 👋
 
 Welcome to my GitHub profile!
 
@@ -20,7 +20,7 @@ I'm a passionate **Software Engineer** currently studying at **Politeknik Negeri
   - **PHP (Laravel)**
   - **JavaScript (React, Vue, Node.js)**
   - **HTML5, CSS3, Sass**
-  - **SQL & NoSQL Databases**
+  - **SQL Databases**
   - Familiar with other technologies/tools as needed
 
 ---
@@ -28,7 +28,7 @@ I'm a passionate **Software Engineer** currently studying at **Politeknik Negeri
 ## 🧑‍🎓 Education
 
 **Politeknik Negeri Indramayu**  
-Semester 5, Software Engineering
+Semester 5, Software Engineer
 
 ---
 
@@ -50,9 +50,7 @@ I'm always open to collaboration, feedback, and new opportunities!
 
 ## 🗣️ Connect With Me
 
-- Email: [your.email@example.com]
-- LinkedIn: [your-linkedin-profile]
-- Portfolio: [your-portfolio-link]
+- Email: [robipermanofficial@gmail.com]
 
 Let's connect, share ideas, and build something extraordinary together!
 
